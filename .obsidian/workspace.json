@@ -143,7 +143,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Z. Academia/Agradecimientos.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,8 +187,9 @@
       "obsidian-textgenerator-plugin:Text Generator: Templates Packages Manager": false
     }
   },
-  "active": "d46e820ab39a8d1e",
+  "active": "06363457648e2342",
   "lastOpenFiles": [
+    "Z. Academia/Agradecimientos.md",
     "Fragments/Is water H₂O.md",
     "0_Bin/Partículas anaximándricas/What is a property.md",
     "0_Bin/Medición/What is measurement.md",
@@ -200,7 +200,6 @@
     "Z. Academia/October in TU Berlin.md",
     "Z. Academia/October in Helsinki.md",
     "Z. Academia/Elements for a Schema.md",
-    "Z. Academia/Agradecimientos.md",
     "Z. Academia",
     "PNGs images and Canvas/isomorphism.png",
     "PNGs images and Canvas/Unity of Science and scientific unity.canvas",
