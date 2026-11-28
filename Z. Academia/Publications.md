@@ -14,18 +14,19 @@
     4. *HOPOS* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQdzwBZLdLCRqpGtLMBDCdfGtMN)
     5. ...
 
-**3. The Progressive, Iterative and Context-Sensitive Dynamics of Model Building** ==(in review)== 
+**3. Staged Model Building** ==(in review)== 
 	1. *The British Journal for the Philosophy of Science* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQfBkQwKHSKDVPTdPNmFlNtJHpn)
 	2. *Philosophy of Science* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQgLXxkXlbBZVNvkphmrdMFhGKr)
 	3. Erkenntnis  (...)
 	4. *Foundation of Science* (https://mail.google.com/mail/u/0/#search/foundation+of+science/FMfcgzQhVNRnbsJSmwQqsmgjjTNHRLSG)
 	5. *Studies in History and Philosophy of Science* (...)
 
-**4 . Pattern Articulation and Scientific Representation** (waiting for Knuuttila´s answer) 
+**4 . Pattern Articulation** (waiting for Knuuttila´s answer) 
 	1. *Synthese* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQgMgKQXTwSLcvMGspdvFSxPFdD)
 
-**5. Discordance Problem** (in work)
-	1. *European Journal of Philosophy of Science* (...)
+**5. Managing Discordance** ==(in review)==
+	1. *European Journal of Philosophy of Science* (https://mail.google.com/mail/u/0/#search/*European+Journal+of+Philosophy+of+Science*+European+Journal+for+Philosophy+of+Science/FMfcgzQhWTnkdRdTmGhHTnBLFWCHfxfk)
+	2. Synthese (...)
 
 **6. The Cubist Strategies Behind Scientific Realism** ==(in review)== 
 	1. *The British Journal for the Philosophy of Science* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQfBkQwKHSKDVPTdPNmFlNtJHpn)
