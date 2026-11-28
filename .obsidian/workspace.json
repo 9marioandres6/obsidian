@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 271.51103591918945
+    "width": 400.2534065246582
   },
   "right": {
     "id": "68428b0eb2b479aa",
@@ -192,8 +192,11 @@
       "obsidian-textgenerator-plugin:Text Generator: Templates Packages Manager": false
     }
   },
-  "active": "79077a48ff3ca4c5",
+  "active": "d46e820ab39a8d1e",
   "lastOpenFiles": [
+    "Fragments/Is water H₂O.md",
+    "0_Bin/Partículas anaximándricas/What is a property.md",
+    "0_Bin/Medición/What is measurement.md",
     "Z. Academia/Todo List.md",
     "Z. Academia/Studying Abroad!.md",
     "Z. Academia/Side Projects.md",
@@ -225,9 +228,6 @@
     "Filosofía y Ciencia/Snowflake generation.md",
     "Filosofía y Ciencia/Reproducción teórica del patrón.md",
     "Filosofía y Ciencia/Realismo científico, intento de intro para Est Anaximándrico.md",
-    "Filosofía y Ciencia/Perspectivismo.md",
-    "Filosofía y Ciencia/Partes no usadas (todavía) del capítulo sobre el target.md",
-    "Filosofía y Ciencia/Metafísica reducida a realismo y verdad.md",
     "Filosofía y Ciencia",
     "Contralógica",
     "0_Bin/Topológico y Paramétrico",
