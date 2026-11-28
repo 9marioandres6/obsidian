@@ -1,36 +1,20 @@
 
+| Axis           | Categories                          |
+| -------------- | ----------------------------------- |
+| **Domains**    | Symbolic · Empirical                |
+| **Characters** | Topological · Parametric            |
+| **Registers**  | Position · Disposition              |
+| **Levels**     | Elemental · Integral · Encompassing |
+| **Stages**     | Building · Assessment · Use         |
 
+| Levels \ Registers | Position | Disposition  |
+| ------------------ | -------- | ------------ |
+| **Elemental**      | Node     | Role         |
+| **Integral**       | Network  | Pattern      |
+| **Encompassing**   | Setting  | Organisation |
+* A node has causal relations with other nodes, fulfils a role within a network, and contributes indirectly to the function that the pattern fulfils within a broader setting.
 
-<table>
-  <thead>
-    <tr>
-      <th><b>Function</b></th>
-      <th>Empirical</th>
-      <th>Symbolic</th>
-      <th></th>
-      <th></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Cause</b></td>
-      <td>Material</td>
-      <td>Formal</td>
-      <td>Efficient</td>
-      <td>Final</td>
-    </tr>
-    <tr>
-      <td><b>Level</b></td>
-      <td>Node</td>
-      <td>Pattern</td>
-      <td>System</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td><b>Format</b></td>
-      <td colspan="2" style="text-align: center;">Unit → Parametric → Mechanical</td>
-      <td colspan="2" style="text-align: center;">Unity → Topological → Organic</td>
-    </tr>
-  </tbody>
-</table>
+- **Role:** The characterisation of a node through its relations within a network.
+- **Pattern:** An arrangement of roles.
+- **Organisation:** An arrangement of patterns.
 
