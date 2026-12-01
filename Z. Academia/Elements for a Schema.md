@@ -1,11 +1,11 @@
 
-| Axis          | Categories                          |
-| ------------- | ----------------------------------- |
-| **Domain**    | Symbolic · Empirical                |
-| **Register**  | Position · Disposition              |
-| **Character** | Topological · Parametric            |
-| **Level**     | Elemental · Integral · Encompassing |
-| **Stage**     | Building · Assessment · Use         |
+| Axis         | Categories                          |
+| ------------ | ----------------------------------- |
+| **Domain**   | Symbolic · Empirical                |
+| **Register** | Position · Disposition              |
+| Character    | Topological · Parametric            |
+| **Level**    | Elemental · Integral · Encompassing |
+| Stage        | Building · Assessment · Use         |
 
 | Levels \ Registers | Position          | Disposition           |
 | ------------------ | ----------------- | --------------------- |
