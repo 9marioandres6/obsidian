@@ -10,7 +10,16 @@ Remaining: **11** days
 
 ---
 
+PUBLISHED:
+* Thermodynamic Robustness Analysis
 
+IN REVIEW
+* Managing Discordance
+* Staged Model Building
+* Pragmatic Cubism
+* Measuring Instrument as Mediators
+
+ONGOING
 * Pattern Enactment
 * Epistemic Shells
 * The Context of Design After the Operational Turn (by 15th December)
@@ -21,11 +30,6 @@ Remaining: **11** days
 * Causality
 * Cognition
 
-IN REVIEW
-* Managing Discordance
-* Staged Model Building
-* Pragmatic Cubism
-* Measuring Instrument as Mediators
-
-PUBLISHED:
-* Thermodynamic Robustness Analysis
+POSSIBLE FURTHER PROJECTS:
+* Pattern Level Explanations
+* The Dilemma of the Case Studies
