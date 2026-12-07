@@ -22,14 +22,12 @@ IN REVIEW
 ONGOING
 * Pattern Enactment
 * Epistemic Shells
-* The Context of Design After the Operational Turn (by 15th December)
 * Anaximandric Vagueness
-* Category Distinctions
 * Biepistemic Science
 * Naturalism
-* Causality
 * Cognition
 
 POSSIBLE FURTHER PROJECTS:
-* Pattern Level Explanations
+* Pattern Level Explanation in Science
 * The Dilemma of the Case Studies
+* The Context of Design from an Error-Based Viewpoint
