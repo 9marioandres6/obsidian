@@ -1,4 +1,4 @@
-
+	
 | Axis         | Categories                          |
 | ------------ | ----------------------------------- |
 | **Domain**   | Symbolic · Empirical                |
