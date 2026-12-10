@@ -10,16 +10,8 @@ Remaining: **11** days
 
 ---
 
-
-* Pattern Enactment
-* Epistemic Shells
-* The Context of Design After the Operational Turn (by 15th December)
-* Anaximandric Vagueness
-* Category Distinctions
-* Biepistemic Science
-* Naturalism
-* Causality
-* Cognition
+PUBLISHED:
+* Thermodynamic Robustness Analysis
 
 IN REVIEW
 * Managing Discordance
@@ -27,5 +19,15 @@ IN REVIEW
 * Pragmatic Cubism
 * Measuring Instrument as Mediators
 
-PUBLISHED:
-* Thermodynamic Robustness Analysis
+ONGOING
+* Pattern Enactment
+* Epistemic Shells
+* Anaximandric Vagueness
+* Biepistemic Science
+* Naturalism
+* Cognition
+
+POSSIBLE FURTHER PROJECTS:
+* Pattern Level Explanation in Science
+* The Dilemma of the Case Studies
+* The Context of Design from an Error-Based Viewpoint
