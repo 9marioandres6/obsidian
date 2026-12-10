@@ -1,6 +1,4 @@
-Yes. Berlin differs from Helsinki because it has **no single TINT-like centre**. The most coherent arrangement would use **TU Berlin’s Institute of History and Philosophy of Science, Technology, and Literature as the formal base**, while drawing on the **Max Planck Institute for the History of Science (MPIWG)** and, more selectively, the **ICI Berlin**. TU Berlin provides the clearest philosophy-of-science host environment; MPIWG adds historical epistemology, experimental practice and material knowledge, and explicitly accommodates research visits. ([tu.berlin](https://www.tu.berlin/en/hpstl "Institute of History and Philosophy of Science, Technology, and Literature"))
-
-## Practical priority for a one-month Berlin visit
+Berlin differs from Helsinki because it has **no single TINT-like centre**. The most coherent arrangement would use **TU Berlin’s Institute of History and Philosophy of Science, Technology, and Literature as the formal base**, while drawing on the **Max Planck Institute for the History of Science (MPIWG)** and, more selectively, the **ICI Berlin**. TU Berlin provides the clearest philosophy-of-science host environment; MPIWG adds historical epistemology, experimental practice and material knowledge, and explicitly accommodates research visits.
 
 ### 1. Axel Gelfert — TU Berlin
 
@@ -9,7 +7,6 @@ Yes. Berlin differs from Helsinki because it has **no single TINT-like centre**.
 Gelfert would probably be the strongest principal host. The most productive discussion would concern:
 
 - how models represent without reproducing their targets;
-    
 - the relation between scientific representation and epistemic function;
     
 - whether your stabilised patterns constitute representations, constraints or both;
