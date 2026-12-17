@@ -18,9 +18,12 @@
 	1. *European Journal of Philosophy of Science* (https://mail.google.com/mail/u/0/#search/*European+Journal+of+Philosophy+of+Science*+European+Journal+for+Philosophy+of+Science/FMfcgzQhWTnkdRdTmGhHTnBLFWCHfxfk)
 	2. Synthese (...)
 
-**Pattern Articulation** (waiting for Knuuttila´s answer) 
-	1. *Synthese* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQgMgKQXTwSLcvMGspdvFSxPFdD)
+**Measurement systems as mediators** ==(in review)==
+	1. *Philosophy & Technology* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQhVrGBbxPXvKMHFGFnkzMQbWpl)
+	2. *European Journal for Philosophy of Science* (...)
 
+**Pattern Articulation** (in working) 
+	1. *Synthese* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQgMgKQXTwSLcvMGspdvFSxPFdD)
 
 **The Cubist Strategies Behind Scientific Realism** (to be revised) 
 	1. *The British Journal for the Philosophy of Science* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQfBkQwKHSKDVPTdPNmFlNtJHpn)
@@ -33,19 +36,14 @@
 
 **Biepistemic Science** (row)
 
-**Measurement systems as mediators** ==(in review)==
-	1. *Philosophy & Technology* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQhVrGBbxPXvKMHFGFnkzMQbWpl)
-	2. *European Journal for Philosophy of Science* (...)
-
 **Introducción a la filosofía de la ciencia** (row)
 
 **Naturalism** (row)
 
 **Category Distinctions** (waiting for publication of Pattern Articulation and Staged Model Building)
 
-**Epistemic Shells: the Missing Link in Robustness Analysis** (to be written, perhaps with Ohnesorge)
+**Epistemic Shells: the Missing Link in Robustness Analysis** (to be written)
 (Safety factors act also as shells)
-
 
 **Anaximandric Vagueness** (to be restructured)
     1. *Erkenntnis* (https://mail.google.com/mail/u/0/?pli=1#search/erkenntnis/FMfcgzQZSsPVcBpnNdsVBTBvFKmTTGSH)
@@ -53,6 +51,8 @@
     3. *British Journal for the History of Philosophy* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQbgJPZnQjmpHqZJctbSfxlBZTp)
     4. *HOPOS* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQdzwBZLdLCRqpGtLMBDCdfGtMN)
     5. ...
+
+
 
 # The Scientific Unity and the Unity of Science
 ## An Engineering Reconstruction of Scientific Practices
