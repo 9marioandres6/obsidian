@@ -7,52 +7,52 @@
     5. *Foundations of Science*  ==**(APROBADO!)**==
     -  o  -
 
-**2. Anaximandric Vagueness** (to be restructured)
-    1. *Erkenntnis* (https://mail.google.com/mail/u/0/?pli=1#search/erkenntnis/FMfcgzQZSsPVcBpnNdsVBTBvFKmTTGSH)
-    2. *Apeiron* (https://mail.google.com/mail/u/0/#search/apeiron/FMfcgzQbfBnznRfHklvLcwqKQNbScsGZ)
-    3. *British Journal for the History of Philosophy* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQbgJPZnQjmpHqZJctbSfxlBZTp)
-    4. *HOPOS* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQdzwBZLdLCRqpGtLMBDCdfGtMN)
-    5. ...
-
-**3. Staged Model Building** ==(in review)== 
+**Staged Model Building** ==(in review)== 
 	1. *The British Journal for the Philosophy of Science* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQfBkQwKHSKDVPTdPNmFlNtJHpn)
 	2. *Philosophy of Science* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQgLXxkXlbBZVNvkphmrdMFhGKr)
 	3. Erkenntnis  (...)
 	4. *Foundation of Science* (https://mail.google.com/mail/u/0/#search/foundation+of+science/FMfcgzQhVNRnbsJSmwQqsmgjjTNHRLSG)
 	5. *Studies in History and Philosophy of Science* (...)
 
-**4 . Pattern Articulation** (waiting for Knuuttila´s answer) 
-	1. *Synthese* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQgMgKQXTwSLcvMGspdvFSxPFdD)
-
-**5. Managing Discordance** ==(in review)==
+**Managing Discordance** ==(in review)==
 	1. *European Journal of Philosophy of Science* (https://mail.google.com/mail/u/0/#search/*European+Journal+of+Philosophy+of+Science*+European+Journal+for+Philosophy+of+Science/FMfcgzQhWTnkdRdTmGhHTnBLFWCHfxfk)
 	2. Synthese (...)
 
-**6. The Cubist Strategies Behind Scientific Realism** ==(in review)== 
+**Pattern Articulation** (waiting for Knuuttila´s answer) 
+	1. *Synthese* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQgMgKQXTwSLcvMGspdvFSxPFdD)
+
+
+**The Cubist Strategies Behind Scientific Realism** (to be revised) 
 	1. *The British Journal for the Philosophy of Science* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQfBkQwKHSKDVPTdPNmFlNtJHpn)
 	2. *Philosophy of Science* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQgLXxkXlbBZVNvkphmrdMFhGKr)
 	3. Erkenntnis  (https://mail.google.com/mail/u/0/?service=mail&flowName=GlifWebSignIn&flowEntry=AccountChooser&ec=asw-gmail-globalnav-signin#inbox/FMfcgzQhWnpgfgqQHMtwLhjRwtjttsnL)
 	4. Journal for General Philosophy of Science (https://mail.google.com/mail/u/0/#inbox/FMfcgzQhWpCFPwkRJlLNjWFjqPXXSVCS)
-	5. Perspectives on Science (...)
+	5. Perspectives on Science (https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhTDLpDPTkCtzhWtDQlNPVwQg)
 
-**7. The Scientific Unity and the Unity of Science**  (row)
+**The Scientific Unity and the Unity of Science**  (row)
 
-**8. Biepistemic Science** (row)
+**Biepistemic Science** (row)
 
-**9. Measurement systems as mediators** ==(in review)==
+**Measurement systems as mediators** ==(in review)==
 	1. *Philosophy & Technology* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQhVrGBbxPXvKMHFGFnkzMQbWpl)
 	2. *European Journal for Philosophy of Science* (...)
 
-**10. Introducción a la filosofía de la ciencia** (row)
+**Introducción a la filosofía de la ciencia** (row)
 
-**11. Naturalism** (row)
+**Naturalism** (row)
 
-**12. Category Distinctions** (waiting for publication of Pattern Articulation and Staged Model Building)
+**Category Distinctions** (waiting for publication of Pattern Articulation and Staged Model Building)
 
-**13. Epistemic Shells: the Missing Link in Robustness Analysis** (to be written, perhaps with Ohnesorge)
+**Epistemic Shells: the Missing Link in Robustness Analysis** (to be written, perhaps with Ohnesorge)
 (Safety factors act also as shells)
 
 
+**Anaximandric Vagueness** (to be restructured)
+    1. *Erkenntnis* (https://mail.google.com/mail/u/0/?pli=1#search/erkenntnis/FMfcgzQZSsPVcBpnNdsVBTBvFKmTTGSH)
+    2. *Apeiron* (https://mail.google.com/mail/u/0/#search/apeiron/FMfcgzQbfBnznRfHklvLcwqKQNbScsGZ)
+    3. *British Journal for the History of Philosophy* (https://mail.google.com/mail/u/0/?pli=1#inbox/FMfcgzQbgJPZnQjmpHqZJctbSfxlBZTp)
+    4. *HOPOS* (https://mail.google.com/mail/u/0/#inbox/FMfcgzQdzwBZLdLCRqpGtLMBDCdfGtMN)
+    5. ...
 
 # The Scientific Unity and the Unity of Science
 ## An Engineering Reconstruction of Scientific Practices
