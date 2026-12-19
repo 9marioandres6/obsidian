@@ -7,7 +7,7 @@
 | Pattern Co-articulation                      | X   | X   | X   |     | X   | X   |
 | Measuring Systems as Mediators               |     |     |     | X   | X   | X   |
 | Managing Discordance                         | X   |     |     | X   |     | X   |
-| Pragmatic Cubism                             |     |     |     |     |     |     |
+| Pragmatic Cubism                             |     |     |     | X   |     | X   |
 
 MB: Model Building
 RA: Robustness Analysis
