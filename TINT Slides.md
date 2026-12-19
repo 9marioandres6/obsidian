@@ -1,10 +1,17 @@
 
-| Chapter                                      | Main research areas involved                                                                     |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| Staged Model Building                        | Model Building · Robustness Analysis · Explanation and Understanding                             |
-| Environmental Sensitivity (Epistemic Shells) | Model Building · Robustness Analysis · Explanation and Understanding                             |
-| Thermodynamic Robustness Analysis            | Model Building · Robustness Analysis · Explanation and Understanding                             |
-| Pattern Co-articulation                      | Scientific Representation · Model Building · Robustness Analysis · Explanation and Understanding |
-| Measuring Systems as Mediators               | Measurement in Science · Model Building · Scientific Representation                              |
-| Managing Discordance                         | Robustness Analysis · Scientific Evidence and Confirmation · Measurement in Science              |
-| Pragmatic Cubism                             | Scientific Evidence and Confirmation · Robustness Analysis                                       |
+| Chapter                                      | MB  | RA  | U+E | M   | R   | E+C |
+| -------------------------------------------- | --- | --- | --- | --- | --- | --- |
+| Staged Model Building                        | X   |     |     |     |     |     |
+| Environmental Sensitivity (Epistemic Shells) |     |     |     |     |     |     |
+| Thermodynamic Robustness Analysis            |     |     |     |     |     |     |
+| Pattern Co-articulation                      |     |     |     |     |     |     |
+| Measuring Systems as Mediators               |     |     |     |     |     |     |
+| Managing Discordance                         |     |     |     |     |     |     |
+| Pragmatic Cubism                             |     |     |     |     |     |     |
+
+MB: Model Building
+RA: Robustness Analysis
+U+E: Scientific Understanding and Explanation
+M: Measurement
+R: Scientific Representation
+E+C: Evidence and Confirmation
