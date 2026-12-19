@@ -1,12 +1,12 @@
 
 | Chapter                                      | MB  | RA  | U+E | M   | R   | E+C |
 | -------------------------------------------- | --- | --- | --- | --- | --- | --- |
-| Staged Model Building                        | X   |     |     |     |     |     |
-| Environmental Sensitivity (Epistemic Shells) |     |     |     |     |     |     |
-| Thermodynamic Robustness Analysis            |     |     |     |     |     |     |
-| Pattern Co-articulation                      |     |     |     |     |     |     |
-| Measuring Systems as Mediators               |     |     |     |     |     |     |
-| Managing Discordance                         |     |     |     |     |     |     |
+| Staged Model Building                        | X   | X   | X   |     |     | X   |
+| Environmental Sensitivity (Epistemic Shells) | X   | X   | X   |     |     |     |
+| Thermodynamic Robustness Analysis            | X   | X   | X   |     |     |     |
+| Pattern Co-articulation                      | X   | X   | X   |     | X   | X   |
+| Measuring Systems as Mediators               |     |     |     | X   | X   | X   |
+| Managing Discordance                         | X   |     |     | X   |     | X   |
 | Pragmatic Cubism                             |     |     |     |     |     |     |
 
 MB: Model Building
