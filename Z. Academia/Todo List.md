@@ -21,7 +21,7 @@ IN REVIEW
 
 ONGOING
 * Pattern Enactment
-* Epistemic Shells
+ * Epistemic Shells
 * Anaximandric Vagueness
 * Biepistemic Science
 * Naturalism
