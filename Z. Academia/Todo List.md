@@ -2,10 +2,11 @@
 
 13 September - 5 October: **23** days
 2 December - 8 December:  **7** days
-10 January - 27 February:  **49** days
+4 January - 27 February:  **55** days
 
-Total: **79** days
-Remaining: **11** days
+Total: **85 days
+Remaining: 5 days
+
 
 
 ---
